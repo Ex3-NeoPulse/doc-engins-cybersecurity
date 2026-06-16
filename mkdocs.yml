@@ -1,0 +1,14 @@
+site_name: Cybersecurity Docs
+site_description: เอกสารเกี่ยวกับความมั่นคงปลอดภัยไซเบอร์
+docs_dir: docs
+nav:
+  - หน้าแรก: index.md
+  - การเข้ารหัสและการถอดรหัส: cryptography.md
+theme:
+  name: readthedocs
+markdown_extensions:
+  - toc:
+      permalink: true
+  - tables
+  - admonition
+  - attr_list
